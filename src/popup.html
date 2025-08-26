@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>DownSort</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>DownSort</h1>
+            <input id="search" type="search" placeholder="Filter downloads (name, host, ext)..." />
+            <select id="groupMode">
+                <option value="ext">By File Extension</option>
+                <option value="host">By Source Host</option>
+                <option value="state">By State</option>
+            </select>
+        </header>
+        <div id="rulesPanel"></div>
+        <div id="list"></div>
+        <footer>
+            <small id="meta"></small>
+        </footer>
+    </div>
+    <script type="module" src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,133 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    background: #111;
+    color: #eee;
+    width: 380px;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+header {
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: #181818;
+}
+
+.rules-empty {
+    font-size: 11px;
+    opacity: .7;
+    margin: 8px;
+}
+
+#rulesPanel {
+    max-height: 140px;
+    overflow: auto;
+    padding: 0 4px 4px;
+}
+
+#rulesPanel li.rule-selected {
+    outline: 1px solid #4d79ff;
+    background: #25304a !important;
+}
+
+#ruleFilterClear {
+    background: #2c3b55;
+    border: 1px solid #3b4d6c;
+}
+
+#ruleFilterClear:hover {
+    background: #34506f;
+}
+
+h1 {
+    font-size: 16px;
+    margin: 0;
+}
+
+#search,
+select {
+    background: #222;
+    border: 1px solid #333;
+    color: #eee;
+    padding: 6px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+#list {
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.group {
+    border: 1px solid #222;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.group>h2 {
+    margin: 0;
+    background: #202020;
+    font-size: 12px;
+    letter-spacing: .5px;
+    padding: 4px 8px;
+    text-transform: uppercase;
+    color: #8ab4ff;
+}
+
+.ext {
+    display: flex;
+    gap: 8px;
+    padding: 6px 8px;
+    align-items: center;
+    background: #151515;
+    border-top: 1px solid #1e1e1e;
+}
+
+.ext:first-of-type {
+    border-top: none;
+}
+
+.ext.disabled {
+    opacity: .45;
+}
+
+.ext img {
+    width: 24px;
+    height: 24px;
+}
+
+.ext .name {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.ext button {
+    margin-left: auto;
+    background: #333;
+    color: #eee;
+    border: 1px solid #444;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 11px;
+    padding: 4px 8px;
+}
+
+.ext button:hover {
+    background: #3d3d3d;
+}
+
+footer {
+    padding: 6px 8px 10px;
+    font-size: 11px;
+    color: #777;
+}

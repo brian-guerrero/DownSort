@@ -1,0 +1,14 @@
+{
+    "name": "downsort",
+    "version": "0.1.0",
+    "private": true,
+    "description": "DownSort Chrome extension asset build utilities",
+    "license": "MIT",
+    "type": "module",
+    "scripts": {
+        "build:icons": "node scripts/gen-icons.js"
+    },
+    "devDependencies": {
+        "sharp": "^0.33.3"
+    }
+}
